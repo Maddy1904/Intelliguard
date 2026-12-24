@@ -2,7 +2,7 @@
 
 **Intelligent PLC-Based Anomaly Detection and Predictive Maintenance Platform**
 
-A local, read-only industrial analytics research project. It compares statistical
+A local, read only industrial analytics research project. It compares statistical
 monitoring with multivariate anomaly detectors on independent HAI and MetroPT-3
 datasets, then exposes calculated results through FastAPI, SQL storage, historical
 replay and a seven-page Streamlit dashboard. No physical PLC is required.

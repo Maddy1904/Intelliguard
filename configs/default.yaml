@@ -1,0 +1,12 @@
+seed: 42
+windows: [6, 30]
+lags: [1, 6]
+max_fit_rows: 5000
+validation_quantile: 0.99
+alert_persistence: 3
+critical_persistence: 30
+cooldown_seconds: 300
+gap_multiplier: 5
+models: [threshold, zscore, ewma, isolation_forest, one_class_svm, lof, context_threshold]
+hai_sensors: [P1_FT01, P1_FT02, P1_LIT01, P1_PIT01, P1_TIT01, P2_CO_rpm, P2_SIT01, P2_VT01, P2_AutoGO, P3_FIT01, P3_LIT01, P3_PIT01]
+metro_sensors: [TP2, TP3, H1, DV_pressure, Reservoirs, Oil_temperature, Motor_current, COMP, DV_eletric, Towers, MPG, LPS, Pressure_switch, Oil_level, Caudal_impulses]

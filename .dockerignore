@@ -1,0 +1,13 @@
+.venv
+.venv311
+.python
+.uv-cache
+.git
+__pycache__
+.pytest_cache
+data/raw
+data/processed
+reports/runs
+models
+*.db
+.env
